@@ -1,0 +1,29 @@
+
+
+
+
+
+
+/* footerr */
+
+.footer {
+    background-color: #ffffff;
+}
+
+.footer .social-icon {
+    font-size: 1.6rem;
+    transition: .3s;
+    color: black;
+}
+
+.footer .social-icon:hover {
+    color: #228700;
+}
+
+footer{
+    background-color: #000000;
+}
+
+footer .text-muted {
+    color: #fff !important;
+}
